@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.9](https://github.com/RockefellerArchiveCenter/rac_schema_validator/compare/rac-schema-validator-v1.1.8...rac-schema-validator-v1.1.9) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([3d8c28d](https://github.com/RockefellerArchiveCenter/rac_schema_validator/commit/3d8c28db817498c6b90596a69bc7dcdff2e57ef7))
+* **deps:** Scheduled dependency updates ([2f8dacc](https://github.com/RockefellerArchiveCenter/rac_schema_validator/commit/2f8dacc59ffce5fc6e8890876fdc14c82b1103c7))
+
 ## [1.1.8](https://github.com/RockefellerArchiveCenter/rac_schema_validator/compare/rac-schema-validator-v1.1.7...rac-schema-validator-v1.1.8) (2026-11-02)
 
 
